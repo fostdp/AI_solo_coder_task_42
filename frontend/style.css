@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0a0a0a;
+    color: #00ff00;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 16px;
+    line-height: 1.6;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.terminal {
+    background-color: #000000;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 900px;
+    min-height: 500px;
+    box-shadow: 0 0 50px rgba(0, 255, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.terminal-header {
+    background-color: #1a1a1a;
+    border-bottom: 1px solid #333333;
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    border-radius: 8px 8px 0 0;
+}
+
+.terminal-buttons {
+    display: flex;
+    gap: 8px;
+    margin-right: 15px;
+}
+
+.btn-close, .btn-minimize, .btn-maximize {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.btn-close {
+    background-color: #ff5f56;
+}
+
+.btn-minimize {
+    background-color: #ffbd2e;
+}
+
+.btn-maximize {
+    background-color: #27ca40;
+}
+
+.terminal-title {
+    color: #888888;
+    font-size: 14px;
+}
+
+.terminal-body {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background-color: #000000;
+}
+
+#output {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.input-line {
+    display: flex;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.prompt {
+    color: #00ff00;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.command-input {
+    background: transparent;
+    border: none;
+    color: #00ff00;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 16px;
+    outline: none;
+    flex: 1;
+    caret-color: #00ff00;
+}
+
+.command-input::placeholder {
+    color: #336633;
+}
+
+.text-success {
+    color: #00ff00;
+}
+
+.text-error {
+    color: #ff5555;
+}
+
+.text-warning {
+    color: #ffff00;
+}
+
+.text-info {
+    color: #55aaff;
+}
+
+.text-dim {
+    color: #555555;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.typing {
+    display: inline-block;
+    border-right: 2px solid #00ff00;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    0%, 49% { border-color: #00ff00; }
+    50%, 100% { border-color: transparent; }
+}
+
+.ascii-art {
+    color: #00ff00;
+    font-size: 12px;
+    line-height: 1.2;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+        font-size: 14px;
+    }
+    
+    .terminal {
+        min-height: 90vh;
+    }
+    
+    .terminal-body {
+        padding: 15px;
+    }
+    
+    .ascii-art {
+        font-size: 8px;
+    }
+}
